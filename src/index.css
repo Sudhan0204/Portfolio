@@ -1,0 +1,212 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #9E3E1B;
+  --color-on-accent: #FFFFFF;
+  --color-accent-soft: #C85A32;
+  --color-accent-container: #FFDBD0;
+  --color-on-accent-container: #3B0D00;
+
+  --color-light-primary: #00442D;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1D5C42;
+  --color-light-on-primary-container: #B0F0CE;
+  --color-light-secondary: #4C6357;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #CFE9D8;
+  --color-light-on-secondary-container: #1F352A;
+  --color-light-tertiary: #61292A;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #7D4040;
+  --color-light-on-tertiary-container: #FFDAD8;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #410002;
+  --color-light-background: #F8FAF6;
+  --color-light-on-background: #191C1A;
+  --color-light-surface: #F8FAF6;
+  --color-light-surface-dim: #D8DBD7;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F0;
+  --color-light-surface-container: #ECEEEA;
+  --color-light-surface-container-high: #E7E9E5;
+  --color-light-surface-container-highest: #E1E3DF;
+  --color-light-on-surface: #191C1A;
+  --color-light-surface-variant: #DBE5DD;
+  --color-light-on-surface-variant: #404943;
+  --color-light-outline: #707973;
+  --color-light-outline-variant: #BFC9C1;
+  --color-light-inverse-surface: #2E312F;
+  --color-light-inverse-on-surface: #EFF1ED;
+  --color-light-inverse-primary: #95D4B3;
+
+  --color-dark-primary: #95D4B3;
+  --color-dark-on-primary: #003825;
+  --color-dark-primary-container: #1D5C42;
+  --color-dark-on-primary-container: #B0F0CE;
+  --color-dark-secondary: #B3CDBD;
+  --color-dark-on-secondary: #1F352A;
+  --color-dark-secondary-container: #354C3F;
+  --color-dark-on-secondary-container: #CFE9D8;
+  --color-dark-tertiary: #FFB3B1;
+  --color-dark-on-tertiary: #542021;
+  --color-dark-tertiary-container: #7D4040;
+  --color-dark-on-tertiary-container: #FFDAD8;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #111412;
+  --color-dark-on-background: #E1E3DF;
+  --color-dark-surface: #111412;
+  --color-dark-surface-dim: #111412;
+  --color-dark-surface-bright: #373A37;
+  --color-dark-surface-container-lowest: #0C0F0D;
+  --color-dark-surface-container-low: #191C1A;
+  --color-dark-surface-container: #1D201E;
+  --color-dark-surface-container-high: #272B28;
+  --color-dark-surface-container-highest: #323633;
+  --color-dark-on-surface: #E1E3DF;
+  --color-dark-surface-variant: #404943;
+  --color-dark-on-surface-variant: #BFC9C1;
+  --color-dark-outline: #8A938C;
+  --color-dark-outline-variant: #404943;
+  --color-dark-inverse-surface: #E1E3DF;
+  --color-dark-inverse-on-surface: #2E312F;
+  --color-dark-inverse-primary: #2C694E;
+
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 96px;
+  --spacing-page-margin: 32px;
+
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-headline: "Instrument Serif", Georgia, serif;
+  --font-title: "Instrument Sans", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-label: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --text-display-xl: 5.5rem;
+  --text-display-xl--line-height: 5.5rem;
+  --text-display-xl--letter-spacing: -2px;
+  --text-display-xl--font-weight: 400;
+
+  --text-display-lg: 4rem;
+  --text-display-lg--line-height: 4.25rem;
+  --text-display-lg--letter-spacing: -1.5px;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.25rem;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 400;
+
+  --text-headline-lg: 2.75rem;
+  --text-headline-lg--line-height: 3rem;
+  --text-headline-lg--letter-spacing: -0.75px;
+  --text-headline-lg--font-weight: 400;
+
+  --text-headline-lg-mobile: 1.75rem;
+  --text-headline-lg-mobile--line-height: 2.125rem;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 400;
+
+  --text-headline-md: 1.75rem;
+  --text-headline-md--line-height: 2.25rem;
+  --text-headline-md--letter-spacing: -0.5px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.75rem;
+  --text-title-lg--letter-spacing: -0.25px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.75rem;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.5px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.25rem;
+  --text-mono-md--letter-spacing: 0.25px;
+  --text-mono-md--font-weight: 500;
+
+  --text-mono-sm: 0.6875rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--letter-spacing: 0.5px;
+  --text-mono-sm--font-weight: 500;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-exhibit-switch: 380ms;
+  --transition-duration-surface-enter: 500ms;
+
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exhibit-switch: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-surface-enter: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pavilion-3d-stage {
+  perspective: 900px;
+}
+
+.pavilion-3d-stack {
+  transform: rotateX(18deg) rotateY(-14deg);
+  transform-style: preserve-3d;
+  transition: transform 320ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.pavilion-3d-stage:hover .pavilion-3d-stack {
+  transform: rotateX(12deg) rotateY(-6deg);
+}
+
+.pavilion-layer {
+  transition: transform 200ms cubic-bezier(0.2, 0, 0, 1), border-color 150ms ease, background-color 150ms ease;
+}
+
+.pavilion-layer:hover {
+  transform: translateZ(14px) translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pavilion-3d-stack,
+  .pavilion-layer {
+    transition: none !important;
+    transform: none !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}
