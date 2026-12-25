@@ -54,7 +54,7 @@ export const PROFILE = {
   phoneHref: 'tel:+919659415347',
   resumeHref: '/Sudharsan-R-Resume.pdf',
   portraitPath:
-    'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c92852bb-a510-405a-85ab-ffa0fde136a4_1600w.jpg',
+    '/sudharsan.jpg',
   linkedinUrl: 'https://linkedin.com/in/sudharsan-07-10-rs002',
   githubUrl: 'https://github.com/Sudhan0204',
   emailHref: 'mailto:sudharsansudhan0204@gmail.com',
